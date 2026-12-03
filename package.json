@@ -27,7 +27,7 @@
     "@mdsvex/plugin-external-links": "^0.1.1",
     "@mdsvex/prettier-plugin": "^0.1.2",
     "@sveltejs/adapter-static": "^4.0.1",
-    "@sveltejs/kit": "^3.4.0",
+    "@sveltejs/kit": "^3.4.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.2",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
