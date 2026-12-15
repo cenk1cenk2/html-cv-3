@@ -35,7 +35,7 @@
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
     "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.1.9",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-svelte": "^3.24.1",
     "mdsvex": "^1.2.0",
     "prettier": "^3.10.2",
@@ -47,7 +47,7 @@
     "svelte-fa": "^4.0.4",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "dependencies": {
     "date-fns": "^4.4.0"
