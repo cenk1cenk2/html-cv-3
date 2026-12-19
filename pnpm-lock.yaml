@@ -79,7 +79,7 @@ importers:
         specifier: ^5.60.2
         version: 5.61.1(@typescript-eslint/types@8.76.0)
       svelte-check:
-        specifier: ^4.7.9
+        specifier: ^4.8.0
         version: 4.8.1(picomatch@4.0.7)(svelte@5.61.1(@typescript-eslint/types@8.76.0))(typescript@6.0.3)
       svelte-eslint-parser:
         specifier: ^1.13.0
