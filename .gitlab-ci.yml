@@ -12,7 +12,7 @@ stages:
 
 include:
   - project: devops/pipelines
-    ref: node@2.2.2
+    ref: node@2.2.3
     file:
       - /node/install.gitlab-ci.yml
       - /node/build.gitlab-ci.yml
